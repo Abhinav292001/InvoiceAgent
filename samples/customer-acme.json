@@ -1,0 +1,6 @@
+{
+  "payerId": "acme",
+  "legalName": "Acme Corp",
+  "aliases": ["Acme Corporation", "ACME"],
+  "accountNumber": "CUST-9001"
+}

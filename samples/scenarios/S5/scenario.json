@@ -1,0 +1,18 @@
+{
+  "id": "S5",
+  "name": "No Remittance",
+  "expectedDecision": "Escalate",
+  "payment": {
+    "senderName": "Delta Co",
+    "amount": 15000,
+    "currency": "USD",
+    "reference": "PAY-S5-15000",
+    "payerId": "delta"
+  },
+  "invoices": [
+    { "invoiceNumber": "INV-8001", "payerId": "delta", "payerName": "Delta Co", "openBalance": 8000, "currency": "USD", "dueDate": "2026-05-05", "status": "Open" },
+    { "invoiceNumber": "INV-8002", "payerId": "delta", "payerName": "Delta Co", "openBalance": 7000, "currency": "USD", "dueDate": "2026-05-12", "status": "Open" }
+  ],
+  "customer": { "payerId": "delta", "legalName": "Delta Co", "aliases": [], "accountNumber": "CUST-9004" },
+  "paymentBehavior": { "averageDaysToPay": 42, "partialPaymentCount": 1, "notes": ["Historically pays without remittance advice"] }
+}

@@ -1,0 +1,26 @@
+[
+  {
+    "invoiceNumber": "INV-1001",
+    "payerId": "acme",
+    "payerName": "Acme Corp",
+    "openBalance": 1200.00,
+    "currency": "USD",
+    "dueDate": "2026-05-15"
+  },
+  {
+    "invoiceNumber": "INV-1002",
+    "payerId": "acme",
+    "payerName": "Acme Corp",
+    "openBalance": 800.00,
+    "currency": "USD",
+    "dueDate": "2026-05-20"
+  },
+  {
+    "invoiceNumber": "INV-1003",
+    "payerId": "acme",
+    "payerName": "Acme Corp",
+    "openBalance": 500.00,
+    "currency": "USD",
+    "dueDate": "2026-06-01"
+  }
+]

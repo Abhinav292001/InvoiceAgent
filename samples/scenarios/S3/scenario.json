@@ -1,0 +1,18 @@
+{
+  "id": "S3",
+  "name": "Duplicate Payment",
+  "expectedDecision": "DuplicatePayment",
+  "payment": {
+    "senderName": "Gamma LLC",
+    "amount": 5000,
+    "currency": "USD",
+    "reference": "PAY-S3-5000",
+    "payerId": "gamma"
+  },
+  "invoices": [
+    { "invoiceNumber": "INV-2001", "payerId": "gamma", "payerName": "Gamma LLC", "openBalance": 0, "currency": "USD", "dueDate": "2026-04-01", "status": "Closed" }
+  ],
+  "remittance": "Payment Reference: PAY-S3-5000\nPayer: Gamma LLC\nTotal Amount: USD 5,000.00\n- INV-2001: USD 5,000.00",
+  "duplicatePayment": true,
+  "customer": { "payerId": "gamma", "legalName": "Gamma LLC", "aliases": [], "accountNumber": "CUST-9003" }
+}

@@ -1,0 +1,18 @@
+{
+  "id": "S2",
+  "name": "Partial Payment",
+  "expectedDecision": "PartialPayment",
+  "payment": {
+    "senderName": "Beta Industries",
+    "amount": 8000,
+    "currency": "USD",
+    "reference": "PAY-S2-8000",
+    "payerId": "beta"
+  },
+  "invoices": [
+    { "invoiceNumber": "INV-6001", "payerId": "beta", "payerName": "Beta Industries", "openBalance": 10000, "currency": "USD", "dueDate": "2026-05-20", "status": "Open" }
+  ],
+  "remittance": "Payment Reference: PAY-S2-8000\nPayer: Beta Industries\nTotal Amount: USD 8,000.00\n- INV-6001: USD 8,000.00",
+  "disputeEmail": "Subject: Shipping charge dispute\nDate: 2026-06-15\n\nWe are deducting shipping charges of USD 2,000 from invoice INV-6001.",
+  "customer": { "payerId": "beta", "legalName": "Beta Industries", "aliases": [], "accountNumber": "CUST-9002" }
+}

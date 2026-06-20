@@ -1,0 +1,18 @@
+{
+  "id": "S6",
+  "name": "Wrong Currency",
+  "expectedDecision": "FxMatch",
+  "payment": {
+    "senderName": "Epsilon GmbH",
+    "amount": 8700,
+    "currency": "EUR",
+    "reference": "PAY-S6-8700",
+    "payerId": "epsilon"
+  },
+  "invoices": [
+    { "invoiceNumber": "INV-9001", "payerId": "epsilon", "payerName": "Epsilon GmbH", "openBalance": 10000, "currency": "USD", "dueDate": "2026-06-10", "status": "Open" }
+  ],
+  "remittance": "Payment Reference: PAY-S6-8700\nPayer: Epsilon GmbH\nTotal Amount: EUR 8,700.00\n- INV-9001: EUR 8,700.00",
+  "fxRate": 0.87,
+  "customer": { "payerId": "epsilon", "legalName": "Epsilon GmbH", "aliases": [], "accountNumber": "CUST-9005" }
+}

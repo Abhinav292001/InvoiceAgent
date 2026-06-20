@@ -1,0 +1,19 @@
+{
+  "id": "S1",
+  "name": "Exact Match",
+  "expectedDecision": "AutoMatch",
+  "payment": {
+    "senderName": "Acme Corp",
+    "amount": 15000,
+    "currency": "USD",
+    "reference": "PAY-S1-15000",
+    "payerId": "acme"
+  },
+  "invoices": [
+    { "invoiceNumber": "INV-5001", "payerId": "acme", "payerName": "Acme Corp", "openBalance": 5000, "currency": "USD", "dueDate": "2026-05-01", "status": "Open" },
+    { "invoiceNumber": "INV-5002", "payerId": "acme", "payerName": "Acme Corp", "openBalance": 7000, "currency": "USD", "dueDate": "2026-05-10", "status": "Open" },
+    { "invoiceNumber": "INV-5003", "payerId": "acme", "payerName": "Acme Corp", "openBalance": 3000, "currency": "USD", "dueDate": "2026-05-15", "status": "Open" }
+  ],
+  "remittance": "Payment Reference: PAY-S1-15000\nPayer: Acme Corp\nTotal Amount: USD 15,000.00\n- INV-5001: USD 5,000.00\n- INV-5002: USD 7,000.00\n- INV-5003: USD 3,000.00",
+  "customer": { "payerId": "acme", "legalName": "Acme Corp", "aliases": ["ACME"], "accountNumber": "CUST-9001" }
+}

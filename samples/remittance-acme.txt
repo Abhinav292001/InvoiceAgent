@@ -1,0 +1,18 @@
+Subject: Remittance Advice - Payment REM-2026-0618
+From: accounts@acme.com
+Date: 2026-06-17
+
+Dear Accounts Receivable,
+
+Please find remittance details for our recent payment:
+
+Payment Reference: REM-2026-0618
+Payer: Acme Corp
+Total Amount: USD 2,000.00
+
+Invoice Allocations:
+- INV-1001: USD 1,200.00
+- INV-1002: USD 800.00
+
+Thank you,
+Acme Corp Accounts Payable

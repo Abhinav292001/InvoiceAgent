@@ -1,0 +1,18 @@
+{
+  "id": "S4",
+  "name": "Unknown Sender",
+  "expectedDecision": "LikelyMatch",
+  "payment": {
+    "senderName": "ACME HOLDINGS LLC",
+    "amount": 12000,
+    "currency": "USD",
+    "reference": "PAY-S4-12000",
+    "payerId": null
+  },
+  "invoices": [
+    { "invoiceNumber": "INV-7001", "payerId": "acme", "payerName": "Acme Corp", "openBalance": 12000, "currency": "USD", "dueDate": "2026-06-01", "status": "Open" }
+  ],
+  "remittance": "Payment Reference: PAY-S4-12000\nPayer: ACME HOLDINGS LLC\nTotal Amount: USD 12,000.00\n- INV-7001: USD 12,000.00",
+  "customer": { "payerId": "acme", "legalName": "Acme Corp", "aliases": ["ACME"], "accountNumber": "CUST-9001" },
+  "hierarchy": { "parentCompany": "ACME HOLDINGS LLC", "subsidiaries": ["Acme Corp", "ACME"] }
+}
